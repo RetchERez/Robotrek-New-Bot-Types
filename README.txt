@@ -1,193 +1,156 @@
-Robotrek: New Bot Types v1.0
+Robotrek: New Bot Types v1.1
 
-Three robot classes with different strengths, penalties and programmed
-attacks, using the original Robotrek sprites and artwork
+Three selectable robot classes with stronger weapon specialties and
+permanent combat traits, using the original Robotrek sprites and artwork
 
-Class names appear in detailed status, the robot roster, equipment and
-Program/Skill screens. The equipment label sits after the top-left rivet,
-above the robot name; the programming label also follows its top-left rivet
-The stat-allocation/body-color screen identifies the class above its name
-The purchase selector previews the highlighted class's starting stats,
-sword/gun/bomb damage multipliers and penalty
-LOW GUARD means low starting Guard
-GUN DELAY +1 means one extra gun recovery unit, capped at the native 12
-MOVE -1 TILE means one fewer tile of battle movement
+Download: https://github.com/RetchERez/Robotrek-New-Bot-Types/releases/tag/v1.1
 
+WHAT CHANGED IN v1.1
+
+- Stronger weapon specialties that also affect RUN programs
+- Infiltrator permanently takes 20% more enemy attack damage
+- Juggernaut permanently takes 20% less enemy attack damage
+- Hunter gun recovery takes 20% longer, including full-gauge programs
+- Purchase previews show the new weapon rates, damage traits and movement
+- Existing typed v1.0 battery saves retain their classes and allocated stats
 
 CHOOSE YOUR ROBOT
 
+                    SWORD/MELEE    GUN/LASER    BOMB
+INFILTRATOR             1.35x        0.65x      0.65x
+HUNTER                  0.75x        1.40x      0.75x
+JUGGERNAUT              1.00x        0.65x      1.25x
+
+Rates multiply damage calculated by the original game. Enemy defenses,
+misses, criticals and the native 999 damage cap still apply
+
 INFILTRATOR - Blue
-- Best suited to melee and quick positioning
-- One extra tile of movement
-- Melee damage is 115% of normal
-- Starts with low Guard, so protect it and invest in defense
-- Guns deal 72% damage and bombs deal 75%
+- Mobile melee specialist with one extra tile of battle movement
+- Swords hit hard; guns and bombs are weaker backup options
+- Takes 20% more damage from direct enemy attacks throughout the game
+- Guard and Energy upgrades remain useful, but do not remove this penalty
+- Try two swords for offense or a right-arm sword and left-arm shield
 
 HUNTER - Green
-- Best suited to guns and lasers
-- Gun damage is 115% of normal
-- Gun actions take an extra recovery unit when the gauge has room
-- Gun-containing RUN programs receive that penalty once per program
-- A full 12-unit recovery gauge stays at 12
-- Melee and bombs both deal 82% damage
+- Ranged specialist with stronger guns and lasers
+- Normal battle movement; melee and bombs are weaker backup options
+- Gun attacks take 20% longer to recover than the same native action
+- The delay applies once to a gun-containing RUN, including a full gauge
+- Charge upgrades still shorten recovery; non-gun actions keep native timing
+- Try two guns for offense or a right-arm gun and left-arm shield
 
 JUGGERNAUT - Red
-- Starts with the most Energy and Guard
-- Bomb damage is 112% of normal
-- One fewer tile of movement
-- Starts with low Charge, so recovery upgrades are useful
-- Guns deal 75% damage and melee deals 93%
+- Durable bomb specialist with ordinary melee as a useful backup
+- Takes 20% less damage from direct enemy attacks throughout the game
+- Moves one fewer tile in battle; guns are weaker backup options
+- Try a back bomb, right-arm sword, left-arm shield and boots
+- Invest in Charge as well as Energy and Guard
 
-Starting stats       Energy  Power  Guard  Speed  Charge
+Damage received traits affect direct enemy attacks after normal defense
+They do not change healing, poison/status damage or self-cost effects
+Hunter's recovery delay changes time, not the native 12-unit program limit
+Small rounding differences are possible because the game uses whole numbers
+
+Starting minimums    Energy  Power  Guard  Speed  Charge
 INFILTRATOR             21      5      2      8       4
 HUNTER                  21      8      4      4       3
 JUGGERNAUT              24      6      7      2       1
 
 Each class starts with 40 total points. These are permanent minimums
-You can keep developing your robot and redistribute points above its floors
+Develop and redistribute points above them as your robots grow
 
-You can own one of each class. Owned classes are greyed out in the purchase
-menu. You can highlight them to inspect their stats, but confirm does nothing
-Purchase prices follow the original game:
-2,000 GP for the first robot, 3,000 for the second and 4,000 for the third
+You can own one of each class. Owned choices are greyed out: you can
+highlight them to inspect their preview, but confirmation does nothing
+Original purchase prices remain 2,000 / 3,000 / 4,000 GP for successive bots
 
+Class names appear in status, roster, equipment, Program/Skill and
+stat-allocation/body-color screens. The purchase preview shows damage
+rates and movement. TAKES 1.20X / TAKES 0.80X mean enemy attack damage
+GUN WAIT 1.2X means longer gun recovery. MOVE +1 / -1 mean tiles
 
-RECOMMENDED EQUIPMENT
+EQUIPMENT AND PROGRAM GUIDE
 
-HUNTER
-- Offensive setup: a gun in each arm
-- Defensive setup: gun in the right arm and shield in the left
-- Keep a back bomb as an optional weaker backup
-- Upgrade Charge to help with gun and program recovery
+Opening gear is one Sword1, Shot1, Bomb1 and Boots1 per robot
+Dual swords or dual guns require a spare weapon or an equipment transfer
+Use equipment available in your current chapter rather than waiting for
+a particular late-game item
+
+R = right arm, L = left arm, X = back weapon
+These letters select equipment slots, not fixed weapon families
+With two swords, RL uses melee; with two guns, RL uses guns
 
 INFILTRATOR
-- Offensive setup: a sword in each arm
-- Defensive setup: sword in the right arm and shield in the left
-- Keep boots equipped and use the extra movement to position well
-- Raise Energy and Guard so the melee approach is less risky
+- Try RR or RRR with a right-arm sword when recovery costs fit
+- Try RL when both arms hold swords
+- Keep a shield available when incoming damage is too dangerous
+- Use movement to reach the right target and avoid unnecessary exposure
+
+HUNTER
+- Try RR or LL with a gun in the corresponding arm
+- Try RL with two guns; costly lasers may need a shorter recipe
+- Keep a short attack available so every choice is not a long recovery
+- Range is valuable, but position carefully before committing to a burst
 
 JUGGERNAUT
-- Main setup: melee weapon right, shield left and bomb on the back
-- Keep boots equipped to help with its shorter movement range
-- Invest in Charge as well as Energy and Guard
-- Use the arms as backup while making bombs the main specialty
+- Try X for a single-bomb program
+- Try RX when the melee part can reach the target
+- Keep boots equipped and plan around the shorter movement range
+- Do not rely on XX when two bombs cost 16: the native gauge holds 12
 
-Use the weapons available in your current chapter. These are loadout styles,
-not a requirement to wait for particular late-game items. Check each arm's
-power and recovery cost after changing equipment
+At the R&D machine, choose Program, select a robot and choose Skill
+Enter the commands, confirm and name the program. In battle, use RUN
+The RUN list has two columns; move right to reach the second column
+The program screen must accept the recipe with your actual equipment
 
+Weapon rates apply to normal and programmed attacks. Mixed RUN programs
+blend the effective contributions of their actual equipped weapon families
+The class modifier is applied once, rather than multiplied per command
+Hunter's delay applies once when a completed program contains a gun
+Support/status effects retain their native behavior
 
-HOW PROGRAMS WORK
+INSTALLATION
 
-R, L and X refer to equipment slots, rather than fixed weapon types:
-- R uses the right arm
-- L uses the left arm
-- X uses the back weapon
+- Extract Robotrek_New_Bot_Types_v1.1.zip
+- Supply a clean, unheadered Robotrek (USA) ROM of 1,572,864 bytes
+- Apply Robotrek_New_Bot_Types_v1.1.bps using a BPS-compatible patcher
+- Apply the patch to the clean game, including when upgrading from v1.0
+- Save the patched ROM separately and open it in your emulator
+- Start a new game to choose your robots normally, or transfer a battery save
 
-The weapon actually equipped in a slot determines its damage family
-With dual guns, both R and L use guns. With dual swords, both use melee
-If you swap weapons between arms, adjust the program commands to match
+The ZIP contains only the BPS patch and README.txt. No game ROM is included
+This patch targets Robotrek (USA); Japanese Slap Stick translations require
+a separate compatibility port
 
-At the R&D machine, choose Program, select your robot, then choose Skill
-Enter the commands, confirm the program and give it a name. During battle,
-choose RUN from the command menu and select your named program
+UPGRADING AND EXISTING SAVES
 
-The RUN list has two columns. Move right to reach the second column
+Back up your save first. Typed v1.0 battery saves use the same format
+Copy the battery save to the new ROM's save name/location as required by
+your emulator, then use Continue. Existing classes gain the v1.1 combat
+traits without changing allocated stats, equipment, names or programs
+Use a battery save rather than an old savestate to transfer progress
 
+Existing untyped vanilla robots display UNKNOWN and retain native behavior
+Older private R42-R44 Dark Signal saves need the separate conversion tool
+in the GitHub repository. They must not be loaded expecting automatic
+class transfer. Conversion resets already-damaged third-robot skills 3-6
+and their names; lost data cannot be reconstructed
 
-RECOMMENDED PROGRAMS
+TESTING AND LIMITS
 
-HUNTER - With two guns
-- RL: try one attack from each gun
-- RR or LL: repeat the gun in one arm
-- RRR or LLL: longer repeats only when the equipped gun costs fit
-- Costly lasers may fit a two-command program but not three repeats
-- With a right-arm gun and left shield, use R-based attack programs
-- A normal shot can outperform a long combo against some enemies
+v1.1 checks cover native normal and pure/mixed RUN damage, direct enemy
+damage and healing/status exemptions, Hunter recovery including full12
+and Charge boundaries, native purchases/owned-choice blocking, class
+menus, battery Save and cold Continue with all program slots and names
+Early and middle-game role battles and prepared late-game attack/recovery
+checkpoints were used. Late test strategies also produced losses on both
+v1.0 and v1.1; these checks do not establish full late-game balance
+Independent rebuild, patch application, checksums and release contents
+are verified. Recovery timing can differ by one frame after rounding
 
-INFILTRATOR - With two swords
-- RR: a short right-arm melee combo to start with
-- RRR: a longer right-arm melee combo when you can reach the target
-- RL: try both swords, especially when their levels are similar
-- With a left shield instead, RR and RRR still use the right sword
-- Move into range before committing to a melee program
-
-JUGGERNAUT - With a back bomb
-- X: a single-bomb program and a simple starting choice
-- RX: a melee-and-bomb program when the target is in melee range
-- Two bomb commands cost more than the native recovery gauge allows
-- Favor a single bomb when the melee part would miss
-
-These are starting suggestions. Weapon level, enemy defense, range and
-recovery all affect the result. The program screen must accept the combo
-with your actual equipment before you can use it
-
-Class bonuses and penalties also affect programmed weapon attacks
-Mixed programs account for each contributing weapon's family. Native
-defenses, misses, criticals and the 999 damage cap remain in effect
-
-
-GAMEPLAY HINTS
-
-- Give each robot weapons that suit its class
-- Invest in Energy and Guard as well as damage
-- Raise Charge to reduce time spent recovering from attacks
-- Keep a shorter program available alongside a long one
-- Check range before using a program that begins with melee
-- Use boots and positioning to help Juggernaut reach useful positions
-- Compare a program with a normal attack against the same enemy
-- Switch robots when another class is better suited to the situation
-
-
-INSTALL THE PATCH
-
-- Extract Robotrek_New_Bot_Types_v1.0.zip
-- Start with a clean, unheadered Robotrek (USA) ROM
-- The clean ROM must be exactly 1,572,864 bytes
-- Apply Robotrek_New_Bot_Types_v1.0.bps with a BPS-compatible patcher
-- Apply it to the clean game each time, rather than an older patched ROM
-- Save the patched game separately and open it in your emulator
-- Start a new game to choose your classes normally
-
-The ZIP contains only the BPS patch and this README.txt
-A game ROM is not included
-
-
-EXISTING SAVES
-
-A new game is recommended. Back up existing saves before transferring them
-R45 and newer battery saves use the same class format as this final build
-
-R42-R44 Dark Signal saves need explicit conversion because class data has
-moved. An optional conversion tool is available separately from this ZIP
-Do not load an unconverted old Dark Signal save expecting its classes
-to transfer automatically
-
-Earlier builds could overwrite the third robot's skills 3-6. Conversion
-resets those four skills and their names by default, so reprogram them
-after loading the converted save. Data already lost in an older save
-cannot be reconstructed. Other skills, stats, items and story data remain
-
-Use a native battery save for transfer. Savestates depend on emulator and
-version. Existing untyped robots display UNKNOWN and retain native behavior
-
-
-TESTING
-
-Earlier checkpoint testing covered ordinary attacks, melee/gun/bomb/mixed
-RUN programs, recovery, saved classes and programs, native saving/loading,
-roster ordering, Copy/Erase Log, representative status effects, KO/Repair,
-native class labels, purchase previews and the ending path
-
-Final release checks focus on choosing each class as the first purchase,
-blocking owned choices, selecting the remaining third class, native saving
-and cold loading of all three classes, all eight program slots and their
-names on each robot, the three normal weapon families and five specialist
-or mixed RUN examples, and Hunter recovery at the full 12-unit cap
-The BPS patch and native ROM title are also checked independently
-
-Testing uses representative checkpoints. A continuous full playthrough and
-every possible weapon, program and stat combination remain untested
+Representative tests do not replace a continuous full playthrough
+Every possible weapon, program, allocation and encounter is not covered
+Report problems with your ROM version, emulator, equipment, program and
+a battery save when possible
 
 VERIFY YOUR FILES
 
@@ -195,9 +158,9 @@ Clean ROM SHA256
 1e2ded7b1e350449b7a99b7ec414525e4b9b086c416deeee5eb3e48e032c46bd
 
 Patched ROM SHA256
-aae1caf3db48f5d2e1cea78b08efe2d3756ca1b5f8974163da1644530468c053
+01d6d6bf3aa6b767c6f2ae47e83a3932694eb450333221be3dd4dd68aef572cf
 
 BPS patch SHA256
-05268a257ecd00869d678017e4f9232ac48ac480acab1fb096a39b0ad61a0cda
+ad46b5f285d314d7a494bddcf301771b6cfc8ec347b8a2845e1c5844a82b4ccf
 
-The native ROM title is NEW BOT TYPES V1.0
+The native ROM title is NEW BOT TYPES V1.1
