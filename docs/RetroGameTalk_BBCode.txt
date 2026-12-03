@@ -1,0 +1,77 @@
+[CENTER][SIZE=7][B]Robotrek: New Bot Types v1.1[/B][/SIZE]
+[B]Three robot classes with lasting strengths and penalties[/B]
+[IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/02-three-class-roster.png[/IMG]
+[SIZE=5][B][URL=https://github.com/RetchERez/Robotrek-New-Bot-Types/releases/download/v1.1/Robotrek_New_Bot_Types_v1.1.zip]DOWNLOAD v1.1[/URL][/B][/SIZE]
+[URL=https://github.com/RetchERez/Robotrek-New-Bot-Types/releases/tag/v1.1]GitHub release and installation instructions[/URL][/CENTER]
+
+Robotrek: New Bot Types gives the original game three selectable robot classes: [B]INFILTRATOR, HUNTER and JUGGERNAUT[/B]. Version 1.1 strengthens their weapon specialties and adds permanent combat traits, so their differences remain meaningful as you upgrade them.
+
+[SIZE=6][B]What is new in v1.1?[/B][/SIZE]
+[LIST]
+[*]Stronger sword, gun and bomb specialties for normal attacks and RUN programs
+[*]Permanent damage vulnerability for Infiltrator and damage reduction for Juggernaut
+[*]Hunter gun recovery is 20% longer, including programs that already fill the native gauge
+[*]Updated purchase previews show the new weapon multipliers, movement and traits
+[*]Typed v1.0 battery saves keep their classes, allocated stats, equipment and programs
+[/LIST]
+
+[SIZE=6][B]INFILTRATOR[/B][/SIZE]
+[B]Mobile melee specialist | Default color: Blue[/B]
+[CENTER][IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/03-infiltrator-status.png[/IMG] [IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/08-infiltrator-dual-swords.png[/IMG][/CENTER]
+[B]Weapon damage:[/B] Sword/melee 1.35x | Gun/laser 0.65x | Bomb 0.65x
+[B]Strength:[/B] One extra tile of movement and stronger melee attacks
+[B]Penalty:[/B] Takes 20% more damage from direct enemy attacks, even after upgrading Guard
+[B]Equipment:[/B] Two swords for offense, or a right-arm sword and left-arm shield for protection; keep boots equipped
+[B]Programs to try:[/B] RR or RRR with a right-arm sword; RL with two swords when the recipe fits
+
+[SIZE=6][B]HUNTER[/B][/SIZE]
+[B]Ranged burst specialist | Default color: Green[/B]
+[CENTER][IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/04-hunter-status.png[/IMG] [IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/09-hunter-dual-guns.png[/IMG][/CENTER]
+[B]Weapon damage:[/B] Sword/melee 0.75x | Gun/laser 1.40x | Bomb 0.75x
+[B]Strength:[/B] Powerful guns and lasers with normal movement
+[B]Penalty:[/B] Gun recovery takes 20% longer, including full-gauge attacks; applies once to a gun-containing RUN
+[B]Equipment:[/B] Two guns for offense, or a right-arm gun and left-arm shield; invest in Charge to shorten recovery
+[B]Programs to try:[/B] RR or LL with the corresponding gun; RL with dual guns; costly lasers may need a shorter recipe
+
+[SIZE=6][B]JUGGERNAUT[/B][/SIZE]
+[B]Durable bomb specialist | Default color: Red[/B]
+[CENTER][IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/05-juggernaut-status.png[/IMG] [IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/10-juggernaut-allocation.png[/IMG][/CENTER]
+[B]Weapon damage:[/B] Sword/melee 1.00x | Gun/laser 0.65x | Bomb 1.25x
+[B]Strength:[/B] Takes 20% less damage from direct enemy attacks and deals stronger bomb damage
+[B]Penalty:[/B] One fewer tile of battle movement
+[B]Equipment:[/B] Back bomb, right-arm melee weapon, left-arm shield and boots; improve Charge alongside durability
+[B]Programs to try:[/B] X for a bomb; RX when the melee part can reach; XX can exceed the native 12-unit limit
+
+[SIZE=6][B]Choose your class before you buy[/B][/SIZE]
+[CENTER][IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/01-class-selection.png[/IMG] [IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/11-hunter-preview.png[/IMG] [IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/12-juggernaut-preview.png[/IMG][/CENTER]
+The selector displays each class's starting stats, weapon multipliers, movement and permanent trait. You can own [B]one of each class[/B]. Owned choices are greyed out and cannot be confirmed, but you can still inspect their preview.
+Purchase prices follow the original game: [B]2,000 GP, 3,000 GP and 4,000 GP[/B]. Starting stats remain permanent minimums; you can develop and redistribute points above them.
+
+[SIZE=6][B]Equipment and RUN tips[/B][/SIZE]
+[CENTER][IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/07-program-class-label.png[/IMG] [IMG]https://raw.githubusercontent.com/RetchERez/Robotrek-New-Bot-Types/v1.1/docs/screenshots/06-opening-battle.png[/IMG][/CENTER]
+[B]R = right arm, L = left arm, X = back weapon[/B]. These select equipment slots, not fixed weapon types. RL uses two guns with dual guns, or two melee weapons with dual swords. Mixed programs account for each contributing weapon family and apply the class modifier once.
+At the R&D machine, choose [B]Program[/B], select your robot, then choose [B]Skill[/B]. Enter the commands, confirm and name the program. In battle, choose [B]RUN[/B]. The list has two columns; move right to reach the second column.
+[LIST]
+[*]Opening gear includes one sword, gun, bomb and pair of boots per robot; dual setups need a spare weapon or a transfer
+[*]Keep a short program available alongside a long one and check that its actual equipment cost fits
+[*]Raise Energy and Guard as well as offense; Charge still helps recovery
+[*]Check range before starting a melee program, and switch robots when another specialty suits the encounter
+[*]Native defenses, misses, criticals and the 999 damage cap still apply
+[/LIST]
+Damage-received traits affect direct enemy attacks. Healing, poison/status damage and self-cost effects retain their normal behavior. Recovery uses whole frames, so small rounding differences are possible.
+
+[SIZE=6][B]Installation and upgrading[/B][/SIZE]
+[LIST]
+[*]Download and extract Robotrek_New_Bot_Types_v1.1.zip
+[*]Supply a clean, unheadered [B]Robotrek (USA)[/B] ROM of [B]1,572,864 bytes[/B]
+[*]Apply the included BPS patch using a BPS-compatible patcher
+[*]Apply v1.1 to the clean ROM, including when upgrading from v1.0
+[*]Save the patched ROM separately and open it in your emulator
+[*]Back up your v1.0 battery save, copy it to the new ROM's save name/location, then use Continue
+[/LIST]
+The ZIP contains [B]only the BPS patch and README.txt[/B]. No game ROM is included. Use a battery save to transfer progress; old savestates are not recommended. Untyped vanilla robots retain native behavior and display UNKNOWN. Earlier private R42-R44 saves need the separately documented conversion tool.
+
+Testing covers representative combat, recovery, menus, purchases and native save checkpoints. A continuous full playthrough and every possible setup have not been tested.
+
+[CENTER][SIZE=5][B][URL=https://github.com/RetchERez/Robotrek-New-Bot-Types/releases/download/v1.1/Robotrek_New_Bot_Types_v1.1.zip]DOWNLOAD ROBOTREK: NEW BOT TYPES v1.1[/URL][/B][/SIZE]
+[URL=https://github.com/RetchERez/Robotrek-New-Bot-Types]GitHub project, README and screenshots[/URL][/CENTER]

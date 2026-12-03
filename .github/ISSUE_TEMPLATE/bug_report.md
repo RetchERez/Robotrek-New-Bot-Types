@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: "Report a reproducible problem in Robotrek: New Bot Types v1.0"
+about: "Report a reproducible problem in Robotrek: New Bot Types v1.1"
 title: ""
 labels: ""
 assignees: ""
@@ -18,7 +18,7 @@ Describe the problem and what you expected to happen
 
 ## Build and emulator
 
-- Release: Robotrek: New Bot Types v1.0
+- Release: Robotrek: New Bot Types v1.1
 - Emulator and version:
 - Clean input ROM SHA-256, if checked:
 - Patched ROM SHA-256, if checked:
