@@ -75,3 +75,7 @@ Clean ROM SHA256: `1e2ded7b1e350449b7a99b7ec414525e4b9b086c416deeee5eb3e48e032c4
 Patched ROM SHA256: `01d6d6bf3aa6b767c6f2ae47e83a3932694eb450333221be3dd4dd68aef572cf`
 
 BPS SHA256: `ad46b5f285d314d7a494bddcf301771b6cfc8ec347b8a2845e1c5844a82b4ccf`
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
